@@ -24,7 +24,7 @@ It treats slop as two separate bugs and fixes both:
 ## Install
 
 ```
-/plugin marketplace add <your-github-username>/expert-ui-design-skill
+/plugin marketplace add JWYQuentin/expert-ui-design-skill
 /plugin install expert-ui-design
 ```
 
