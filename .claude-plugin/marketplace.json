@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "expert-ui-design-skill",
+  "description": "A Claude Code skill that pushes AI-generated web design past 'AI slop' toward expert human-designer quality.",
+  "owner": {
+    "name": "meizunhong"
+  },
+  "plugins": [
+    {
+      "name": "expert-ui-design",
+      "description": "Make AI-built websites resemble the work of an expert human UI/UX designer: genre commitment, a slop blacklist, a craft floor, and a mandatory screenshot critique loop.",
+      "source": "./",
+      "category": "design"
+    }
+  ]
+}

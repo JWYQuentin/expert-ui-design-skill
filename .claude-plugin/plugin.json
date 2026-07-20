@@ -1,0 +1,8 @@
+{
+  "name": "expert-ui-design",
+  "description": "Make AI-built websites resemble the work of an expert human UI/UX designer: genre commitment, a slop blacklist, a craft floor, and a mandatory screenshot critique loop.",
+  "version": "0.1.0",
+  "author": {
+    "name": "meizunhong"
+  }
+}
